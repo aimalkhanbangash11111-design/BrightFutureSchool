@@ -1,4 +1,8 @@
 ﻿# Bright Future School - Student Upload API
+## This step
+What changed: Added Tests section in README with test output as text. Fixed supervisor feedback - Test 1 Valid CSV and Test 2 Invalid CSV now documented.
+Run: dotnet run
+Then test with: .\test.ps1
 
 ## Run
 
@@ -55,5 +59,17 @@ Test 2 - Invalid CSV (bad.csv):
 
 
 
-Decision: CSV is validated in Program.cs for file type, size and header, and returns ProblemDetails for each bad case.
+Decision: CSV is validated in Program.cs for file type, size and header, and returns ProblemDetails for each bad case.<Configuration>
+
+&#x20; <Add OfficeClientEdition="64" Channel="Current">
+
+&#x20;   <Product ID="VisioProRetail">
+
+&#x20;     <Language ID="en-us" />
+
+&#x20;   </Product>
+
+&#x20; </Add>
+
+</Configuration>
 
