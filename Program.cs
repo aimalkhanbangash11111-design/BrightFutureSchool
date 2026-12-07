@@ -50,7 +50,7 @@ app.MapPost("/api/upload", async (IFormFile file) =>
     }
 
     return Results.Ok(new { totalRows, importedCount, errorCount, errors });
-});
+}).DisableAntiforgery();
 
 app.Run();
 

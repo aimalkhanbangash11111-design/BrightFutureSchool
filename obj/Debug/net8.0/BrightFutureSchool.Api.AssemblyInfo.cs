@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BrightFutureSchool.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+26496693334ab932f2b4d98096ec7a68c3ca1cf4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+adc0dfa34d7788a486510b00e6c2d4281b19cbed")]
 [assembly: System.Reflection.AssemblyProductAttribute("BrightFutureSchool.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BrightFutureSchool.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
