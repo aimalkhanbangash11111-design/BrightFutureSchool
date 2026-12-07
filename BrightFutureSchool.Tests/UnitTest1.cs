@@ -39,7 +39,10 @@ public class UploadEndpointTests : IClassFixture<WebApplicationFactory<Program>>
         content.Add(fileContent, "file", "bad.csv");
 
         var response = await _client.PostAsync("/api/upload", content);
+var body = await response.Content.ReadAsStringAsync();
 
-        Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+Assert.Equal(HttpStatusCode.BadRequest, response.StatusCode);
+Assert.Contains("title", body);
+Assert.Contains("Invalid header", body);
     }
 }
