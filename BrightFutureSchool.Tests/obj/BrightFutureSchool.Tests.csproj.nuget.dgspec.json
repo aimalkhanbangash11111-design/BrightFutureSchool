@@ -1,7 +1,7 @@
 {
   "format": 1,
   "restore": {
-    "E:\\BrightFutureSchool\\BrightFutureSchool.Tests\\BrightFutureSchool.Tests.csproj": {}
+    "E:\\BrightFutureSchool\\BrightFutureSchool.Api\\BrightFutureSchool.Tests\\BrightFutureSchool.Tests.csproj": {}
   },
   "projects": {
     "E:\\BrightFutureSchool\\BrightFutureSchool.Api\\BrightFutureSchool.Api.csproj": {
@@ -70,14 +70,14 @@
         }
       }
     },
-    "E:\\BrightFutureSchool\\BrightFutureSchool.Tests\\BrightFutureSchool.Tests.csproj": {
+    "E:\\BrightFutureSchool\\BrightFutureSchool.Api\\BrightFutureSchool.Tests\\BrightFutureSchool.Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\BrightFutureSchool\\BrightFutureSchool.Tests\\BrightFutureSchool.Tests.csproj",
+        "projectUniqueName": "E:\\BrightFutureSchool\\BrightFutureSchool.Api\\BrightFutureSchool.Tests\\BrightFutureSchool.Tests.csproj",
         "projectName": "BrightFutureSchool.Tests",
-        "projectPath": "E:\\BrightFutureSchool\\BrightFutureSchool.Tests\\BrightFutureSchool.Tests.csproj",
+        "projectPath": "E:\\BrightFutureSchool\\BrightFutureSchool.Api\\BrightFutureSchool.Tests\\BrightFutureSchool.Tests.csproj",
         "packagesPath": "C:\\Users\\ACME\\.nuget\\packages\\",
-        "outputPath": "E:\\BrightFutureSchool\\BrightFutureSchool.Tests\\obj\\",
+        "outputPath": "E:\\BrightFutureSchool\\BrightFutureSchool.Api\\BrightFutureSchool.Tests\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\ACME\\AppData\\Roaming\\NuGet\\NuGet.Config"

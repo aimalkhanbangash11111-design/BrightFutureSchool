@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "c5SuMCXLIL4LrhoqhxYmnSJrDREiF15A1c7YouVPkMae4T4PYggBZPzRA+T5BpfR+yrP3hKdK2kKYzeZaBKs0Q==",
+  "dgSpecHash": "yicOS8ce5goPrfVl1vtwJ5rQWAWsXHTzyIOtYyodDaYX/FzTe2NRM4fXQlbm5394pAADoJFF3Og/RYorw7cBvQ==",
   "success": true,
-  "projectFilePath": "E:\\BrightFutureSchool\\BrightFutureSchool.Tests\\BrightFutureSchool.Tests.csproj",
+  "projectFilePath": "E:\\BrightFutureSchool\\BrightFutureSchool.Api\\BrightFutureSchool.Tests\\BrightFutureSchool.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ACME\\.nuget\\packages\\coverlet.collector\\6.0.0\\coverlet.collector.6.0.0.nupkg.sha512",
     "C:\\Users\\ACME\\.nuget\\packages\\microsoft.aspnetcore.mvc.testing\\8.0.8\\microsoft.aspnetcore.mvc.testing.8.0.8.nupkg.sha512",

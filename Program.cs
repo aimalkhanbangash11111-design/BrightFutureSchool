@@ -1,5 +1,5 @@
 using System.Text;
-
+using BrightFutureSchool.Api;
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
@@ -10,7 +10,7 @@ app.MapPost("/api/upload", async (IFormFile file) =>
 
     using var reader = new StreamReader(file.OpenReadStream());
     var header = await reader.ReadLineAsync();
-    if (header == null || header.Trim() != "StudentId,FullName,Email,Class")
+    if (!CsvValidator.IsValidHeader(header))
         return Results.Problem("Invalid header. Expected: StudentId,FullName,Email,Class", statusCode: 400);
 
     int totalRows = 0, importedCount = 0, errorCount = 0;
@@ -21,6 +21,12 @@ app.MapPost("/api/upload", async (IFormFile file) =>
     {
         if (string.IsNullOrWhiteSpace(line)) continue;
         totalRows++;
+        if (!CsvValidator.IsValidRow(line))
+{
+    errorCount++;
+    errors.Add(new { row = totalRows, error = "Invalid row data" });
+    continue;
+}
         var parts = line.Split(',');
         if (parts.Length != 4)
         {
