@@ -12,5 +12,7 @@
   </ItemGroup>
 <ItemGroup>
   <Compile Remove="BrightFutureSchool.Tests\**" />
+  <None Remove="BrightFutureSchool.Tests\**" />
+<Content Remove="BrightFutureSchool.Tests\**" />
 </ItemGroup>
 </Project>
