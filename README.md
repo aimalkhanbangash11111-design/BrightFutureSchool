@@ -27,7 +27,7 @@ dotnet test BrightFutureSchool.Tests
 Output:
 Passed! - Failed: 0, Passed: 2, Skipped: 0, Total: 2
 
-Test 1 - ValidCsv_ReturnsTrue: PASS - main path works
-Test 2 - InvalidCsv_ReturnsFalse: PASS - failure path returns false
+Test 1 - GoodUpload_ReturnsOk: PASS - POST /api/upload with valid CSV returns 200 and importedCount
+Test 2 - BadUpload_ReturnsBadRequest: PASS - POST /api/upload with invalid header returns 400 with ProblemDetails (title + detail)
 
 Decision: CSV is validated in CsvValidator.cs for header and row data, and Program.cs returns ProblemDetails for each bad case.
